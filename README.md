@@ -8,9 +8,10 @@
 
 ## 🎮 Projects
 
-### Project UOU (2026.05 ~ 진행 중)
+### Project UOU (한 우산 아래) (2026.05 ~ 진행 중)
 
 > Unreal Engine 5 기반 팀 게임 프로젝트
+- 2026 인디게임 데브캠프 최종 선정작
 
 ### [DMS_Merc (돈미세 용병단)](https://github.com/fut71/DMS_Merc) (2024.04 ~ 2024.11)
 
